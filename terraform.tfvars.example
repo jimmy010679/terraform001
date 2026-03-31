@@ -1,0 +1,11 @@
+# 應用程式名稱
+app_name       = "tf001"
+
+# GCP 專案 ID (例如: your-project-id-12345)
+project_id     = ""
+
+# 部署區域 (預設: asia-east1)
+region         = "asia-east1"
+
+# Serverless VPC Access Connector 專用網段。規範：須為 /28 且不得與 VPC 內其他子網或 On-premise 網段重疊。
+connector_cidr = "10.8.0.0/28"
